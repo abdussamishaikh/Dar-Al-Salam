@@ -1,0 +1,216 @@
+{
+  "homePreviews": [
+    {
+      "id": "laptop-computer-sales",
+      "title": "Laptop & Computer Sales",
+      "description": "Business and personal laptops and desktops from trusted global brands including Dell, HP, Lenovo, Toshiba, Huawei, and Apple.",
+      "icon": "laptop",
+      "category": "Devices & Hardware"
+    },
+    {
+      "id": "mobile-phone-sales-services",
+      "title": "Mobile Phone Sales & Services",
+      "description": "Smartphones, mobile phone repairs, and tablet repair services delivered with reliable diagnostics and quality parts.",
+      "icon": "smartphone",
+      "category": "Devices & Hardware"
+    },
+    {
+      "id": "computer-laptop-repair",
+      "title": "Computer & Laptop Repairs",
+      "description": "Expert hardware and software repair for laptops, desktop computers, MacBooks, and iMacs to keep your work uninterrupted.",
+      "icon": "wrench",
+      "category": "Repair & Maintenance"
+    },
+    {
+      "id": "cctv-surveillance",
+      "title": "CCTV & Surveillance",
+      "description": "Complete CCTV camera and NVR surveillance systems from Hikvision, CP Plus, and UNV (Uniview) for offices, shops, and warehouses.",
+      "icon": "cctv",
+      "category": "Security & Access"
+    },
+    {
+      "id": "networking-structured-cabling",
+      "title": "Networking & Structured Cabling",
+      "description": "Reliable structured cabling, network infrastructure, and business Wi-Fi solutions engineered for seamless connectivity.",
+      "icon": "network",
+      "category": "Networking & Connectivity"
+    },
+    {
+      "id": "it-services",
+      "title": "Business IT Services",
+      "description": "End-to-end IT support, computer setup, email hosting, and endpoint security tailored for offices, shops, and warehouses.",
+      "icon": "server",
+      "category": "Business IT & Cloud"
+    }
+  ],
+  "services": [
+    {
+      "id": "laptop-computer-sales",
+      "title": "Laptop & Computer Sales",
+      "description": "Supply of reliable business and personal laptops, desktops, and workstations from leading global manufacturers.",
+      "icon": "laptop",
+      "category": "Devices & Hardware",
+      "brandsLabel": "Brands",
+      "brands": ["Dell", "HP", "Lenovo", "Toshiba", "Huawei", "Apple"],
+      "items": []
+    },
+    {
+      "id": "mobile-phone-sales-services",
+      "title": "Mobile Phone Sales & Services",
+      "description": "New mobile devices alongside professional repair and diagnostic services for smartphones and tablets.",
+      "icon": "smartphone",
+      "category": "Devices & Hardware",
+      "brandsLabel": "Brands",
+      "brands": [],
+      "items": [
+        "Mobile phone sales",
+        "Mobile phone repair",
+        "Tablet repair"
+      ]
+    },
+    {
+      "id": "computer-laptop-repair",
+      "title": "Computer & Laptop Repair",
+      "description": "Comprehensive hardware diagnostics, component replacement, and system servicing for Windows and Apple computers.",
+      "icon": "wrench",
+      "category": "Repair & Maintenance",
+      "brandsLabel": "Brands",
+      "brands": [],
+      "items": [
+        "Laptop repair",
+        "Computer repair",
+        "MacBook repair",
+        "iMac repair"
+      ]
+    },
+    {
+      "id": "cctv-cameras",
+      "title": "CCTV Cameras",
+      "description": "High-definition indoor and outdoor surveillance camera installations for commercial and residential premises.",
+      "icon": "cctv",
+      "category": "Security & Access",
+      "brandsLabel": "Brands",
+      "brands": ["Hikvision", "CP Plus", "UNV (Uniview)"],
+      "items": []
+    },
+    {
+      "id": "nvr-systems",
+      "title": "NVR Systems",
+      "description": "Network Video Recorder systems engineered for continuous recording, remote viewing, and dependable video storage.",
+      "icon": "hard-drive",
+      "category": "Security & Access",
+      "brandsLabel": "Brands",
+      "brands": ["Hikvision", "CP Plus", "UNV (Uniview)"],
+      "items": []
+    },
+    {
+      "id": "attendance-machines-door-locks",
+      "title": "Attendance Machines & Door Locks",
+      "description": "Biometric time attendance terminals and electronic door lock access control systems for workplaces.",
+      "icon": "fingerprint",
+      "category": "Security & Access",
+      "brandsLabel": "Brands",
+      "brands": ["ZKTeco", "eSSL"],
+      "items": [
+        "Attendance machines",
+        "Door lock systems"
+      ]
+    },
+    {
+      "id": "video-door-phone",
+      "title": "Video Door Phone",
+      "description": "Intercom and video door phone systems for clear visitor verification and secure entry management.",
+      "icon": "video",
+      "category": "Security & Access",
+      "brandsLabel": "Brands",
+      "brands": ["Hikvision", "Panasonic"],
+      "items": []
+    },
+    {
+      "id": "telephone-systems",
+      "title": "Telephone Systems",
+      "description": "Business IP PBX and office telephone systems designed for clear internal and external communications.",
+      "icon": "phone-call",
+      "category": "Networking & Connectivity",
+      "brandsLabel": "Brands",
+      "brands": ["Grandstream", "Yeastar", "Panasonic", "NEC"],
+      "items": []
+    },
+    {
+      "id": "structured-cabling",
+      "title": "Structured Cabling",
+      "description": "Organized, standards-compliant data cabling and network infrastructure for reliable business operations.",
+      "icon": "cable",
+      "category": "Networking & Connectivity",
+      "brandsLabel": "Brands",
+      "brands": [],
+      "items": [
+        "Structured cabling",
+        "Network infrastructure",
+        "Business connectivity"
+      ]
+    },
+    {
+      "id": "email-web-hosting",
+      "title": "Email & Web Hosting",
+      "description": "Business email setup, domain management, and reliable web hosting solutions on trusted global platforms.",
+      "icon": "globe",
+      "category": "Business IT & Cloud",
+      "brandsLabel": "Platforms",
+      "brands": ["GoDaddy", "Microsoft 365", "Hostinger", "Bluehost"],
+      "items": []
+    },
+    {
+      "id": "endpoint-protection",
+      "title": "Endpoint Protection",
+      "description": "Enterprise-grade antivirus and endpoint security to safeguard workstations, laptops, and business data.",
+      "icon": "shield-check",
+      "category": "Business IT & Cloud",
+      "brandsLabel": "Brands",
+      "brands": ["Kaspersky", "ESET NOD32", "ESET"],
+      "items": []
+    },
+    {
+      "id": "printer-setup-installation",
+      "title": "Printer Setup & Installation",
+      "description": "Office and network printer installation, driver configuration, and ongoing troubleshooting support.",
+      "icon": "printer",
+      "category": "Repair & Maintenance",
+      "brandsLabel": "Brands",
+      "brands": [],
+      "items": [
+        "Printer setup",
+        "Printer installation",
+        "Configuration and support"
+      ]
+    },
+    {
+      "id": "wifi-solutions",
+      "title": "Wi-Fi Solutions",
+      "description": "High-coverage commercial wireless networking and access point deployment for seamless office connectivity.",
+      "icon": "wifi",
+      "category": "Networking & Connectivity",
+      "brandsLabel": "Brands",
+      "brands": [],
+      "items": [
+        "Wi-Fi installation",
+        "Wireless networking",
+        "Business connectivity"
+      ]
+    },
+    {
+      "id": "it-services",
+      "title": "IT Services",
+      "description": "Complete IT support, workstation deployment, and ongoing technology management for offices, shops, and warehouses.",
+      "icon": "server",
+      "category": "Business IT & Cloud",
+      "brandsLabel": "Solutions for",
+      "brands": ["Offices", "Shops", "Warehouses"],
+      "items": [
+        "IT service and support",
+        "Computer setup",
+        "Business technology support"
+      ]
+    }
+  ]
+}

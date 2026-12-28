@@ -1,0 +1,121 @@
+{
+  "companyName": "DAR AL SALAM MOBILE & COMPUTER TRADING",
+  "shortName": "DAR AL SALAM",
+  "logoInitials": "DS",
+  "tagline": "MOBILE & COMPUTER TRADING",
+  "establishedYear": "2016",
+  "domain": "daralsalamcomputer.com",
+  "websiteUrl": "https://daralsalamcomputer.com",
+  "emails": {
+    "sales": "sales@daralsalamcomputer.com",
+    "support": "support@daralsalamcomputer.com"
+  },
+  "phones": {
+    "sales": {
+      "label": "Sales",
+      "display": "0555991769",
+      "href": "tel:0555991769"
+    },
+    "support": {
+      "label": "Support",
+      "display": "0561204459",
+      "href": "tel:0561204459"
+    }
+  },
+  "whatsapp": {
+    "number": "971555991769",
+    "display": "0555991769",
+    "url": "https://wa.me/971555991769",
+    "defaultMessage": "Hello Dar Al Salam, I would like to enquire about your products and IT services."
+  },
+  "address": {
+    "company": "DAR AL SALAM MOBILE & COMPUTER TRADING",
+    "area": "Muwailah Commercial, AL TAIF A2 Building",
+    "building": "",
+    "shop": "SHOP #8",
+    "city": "Sharjah",
+    "country": "UAE",
+    "formattedLines": [
+      "DAR AL SALAM MOBILE & COMPUTER TRADING",
+      "Muwailah Commercial,",
+      "AL TAIF A2 Building,",
+      "SHOP #8,",
+      "Sharjah, UAE."
+    ]
+  },
+  "googleMaps": {
+    "searchQuery": "DAR AL SALAM MOBILE & COMPUTER TRADING Muwailah Commercial AL TAIF A2 Building SHOP #8 Sharjah UAE",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=DAR+AL+SALAM+MOBILE+%26+COMPUTER+TRADING+Muwailah+Commercial+AL+TAIF+A2+Building+SHOP+8+Sharjah+UAE",
+    "embedUrl": "https://maps.google.com/maps?q=Muwailah+Commercial+AL+TAIF+A2+Building+Sharjah+UAE&t=&z=16&ie=UTF8&iwloc=&output=embed"
+  },
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "About", "path": "/about" },
+    { "label": "Services", "path": "/services" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "socialLinks": [],
+  "businessDescription": "Dar Al Salam provides laptop and computer sales, mobile phone sales and repair services, IT support, networking, CCTV surveillance, security solutions and complete technology solutions for offices, shops and warehouses.",
+  "seo": {
+    "title": "Dar Al Salam Mobile & Computer Trading | IT Solutions Sharjah",
+    "description": "Laptop sales, mobile sales and repair, CCTV, networking and complete IT services in Sharjah, UAE. Dar Al Salam Mobile & Computer Trading, established in 2016.",
+    "pages": {
+      "home": {
+        "title": "Dar Al Salam Mobile & Computer Trading | IT Solutions Sharjah",
+        "description": "Laptop sales, mobile sales and repair, CCTV, networking and complete IT services in Sharjah, UAE. Dar Al Salam Mobile & Computer Trading, established in 2016.",
+        "keywords": "Dar Al Salam, mobile shop Sharjah, laptop sales Sharjah, computer repair Sharjah, CCTV installation Sharjah, IT solutions UAE",
+        "path": "/"
+      },
+      "about": {
+        "title": "About Us | Dar Al Salam Mobile & Computer Trading Sharjah",
+        "description": "Established in 2016 in Muwailah Commercial, Sharjah, Dar Al Salam provides laptop and computer sales, mobile repairs, CCTV, networking, and business IT solutions.",
+        "keywords": "About Dar Al Salam, IT company Sharjah, Muwailah Commercial computer shop, Sharjah mobile repair",
+        "path": "/about"
+      },
+      "services": {
+        "title": "Services: Laptops, Mobile Repair, CCTV & Business IT | Dar Al Salam",
+        "description": "Explore laptop & computer sales, mobile & MacBook repair, Hikvision CCTV, NVR systems, ZKTeco attendance, Grandstream PBX, structured cabling, Wi-Fi, Microsoft 365 & Kaspersky in Sharjah.",
+        "keywords": "Dell HP Lenovo Apple Sharjah, MacBook repair Sharjah, Hikvision CCTV Sharjah, ZKTeco attendance UAE, structured cabling Sharjah, Kaspersky ESET",
+        "path": "/services"
+      },
+      "contact": {
+        "title": "Contact Us | Dar Al Salam Mobile & Computer Trading Sharjah",
+        "description": "Contact Dar Al Salam Mobile & Computer Trading in Muwailah Commercial, AL TAIF A2 Building, SHOP #8, Sharjah. Call Sales 0555991769 or Support 0561204459.",
+        "keywords": "Dar Al Salam contact, Dar Al Salam Sharjah location, 0555991769, 0561204459, Muwailah Commercial AL TAIF A2",
+        "path": "/contact"
+      }
+    }
+  },
+  "testimonials": [
+    {
+      "name": "Mohamed Malik",
+      "rating": 5,
+      "review": "Mobile accessories good collection available and quick services, specially kids tab cover designs."
+    },
+    {
+      "name": "Anas Ahamed",
+      "rating": 5,
+      "review": "Best & quick service good job 👏 👍🏻 specially that technician team 💻📱"
+    },
+    {
+      "name": "Sehu Abu",
+      "rating": 5,
+      "review": "Good service and very low prices ☺️☺️☺️"
+    },
+    {
+      "name": "Azar Aye",
+      "rating": 5,
+      "review": "I buy the iphone 17 original case less price and good quality products"
+    },
+    {
+      "name": "Joby Varghese",
+      "rating": 5,
+      "review": "Excellent customer handling, reasonable price, genuine quality and overall the best shop to buy mobile accessories"
+    },
+    {
+      "name": "Jiyavudeen N",
+      "rating": 5,
+      "review": "Affordable price happy to visit the store"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #071B33;
+  --color-navy-light: #0D2847;
+  --color-brand-blue: #1471B8;
+  --color-brand-blue-hover: #0F5A94;
+  --color-brand-red: #E44632;
+  --color-brand-red-hover: #C93825;
+  --color-brand-cyan: #5AB0EE;
+  --color-surface-light: #F3F7FA;
+  --color-ink: #0B2038;
+  --color-muted: #55687D;
+  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+}
+
+.bg-navy-grid {
+  background-color: #071B33;
+  background-image:
+    radial-gradient(circle at 82% 20%, rgba(20, 113, 184, 0.34) 0%, transparent 50%),
+    radial-gradient(circle at 12% 85%, rgba(90, 176, 238, 0.14) 0%, transparent 42%),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes kenBurns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay {
+  animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.animate-slide-progress {
+  transform-origin: left;
+  animation: slideProgress 6s linear forwards;
+}
+
+.animate-ken-burns {
+  animation: kenBurns 7s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay,
+  .animate-slide-progress,
+  .animate-ken-burns {
+    animation: none;
+  }
+}
