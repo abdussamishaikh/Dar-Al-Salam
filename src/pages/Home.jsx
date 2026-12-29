@@ -14,9 +14,11 @@ import {
   ChevronLeft,
   ChevronRight,
   ArrowUpRight,
+  MessageCircle,
 } from 'lucide-react';
 import siteConfig from '../data/siteconfig.json';
 import servicesData from '../data/services.json';
+import productsData from '../data/products.json';
 import HeroSection from '../components/HeroSection';
 import SeoHead from '../components/SeoHead';
 import ServiceIcon from '../components/ServiceIcon';
@@ -61,8 +63,18 @@ const WHY_CHOOSE_US = [
   },
 ];
 
+function pickRandomProducts(list, count) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, count);
+}
+
 export default function Home() {
   const [activeReview, setActiveReview] = useState(0);
+  const [featuredProducts] = useState(() => pickRandomProducts(productsData.products, 8));
   const reviews = siteConfig.testimonials;
   const currentReview = reviews[activeReview];
 
@@ -222,6 +234,80 @@ export default function Home() {
                     </p>
                   </div>
                 </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Products Section (8 Random Products) */}
+      <section className="border-t border-slate-200/80 bg-white py-16 sm:py-22">
+        <div className="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div className="max-w-2xl">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-red">
+                Hardware &amp; Devices
+              </p>
+              <h2 className="mt-2 font-heading text-2xl font-extrabold tracking-tight text-navy sm:text-3xl lg:text-4xl">
+                Featured Products
+              </h2>
+              <p className="mt-2 text-sm text-muted sm:text-base">
+                Explore laptops, mobiles, security cameras, networking gear, and business hardware available at our Sharjah store.
+              </p>
+            </div>
+
+            <Button to="/products" variant="primary" size="md">
+              <span>View All Products</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Button>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {featuredProducts.map((product) => {
+              const whatsappHref = `${siteConfig.whatsapp.sales.url}?text=${encodeURIComponent(
+                `Hello Dar Al Salam Sales, I would like to enquire about ${product.title}.`
+              )}`;
+
+              return (
+                <article
+                  key={product.id}
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-surface-light/40 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-brand-blue/35 hover:bg-white hover:shadow-xl"
+                >
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-light">
+                    <img
+                      src={product.image}
+                      alt={product.title}
+                      className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    <span className="absolute left-3 top-3 rounded-full bg-navy/85 px-3 py-1 text-[11px] font-semibold tracking-wide text-brand-cyan backdrop-blur-sm">
+                      {product.category}
+                    </span>
+                  </div>
+
+                  <div className="flex flex-1 flex-col justify-between p-5">
+                    <div>
+                      <h3 className="font-heading text-lg font-bold text-navy transition-colors group-hover:text-brand-blue">
+                        {product.title}
+                      </h3>
+                      <p className="mt-1.5 text-sm leading-relaxed text-muted">
+                        {product.description}
+                      </p>
+                    </div>
+
+                    <div className="mt-4 pt-3 border-t border-slate-200/70">
+                      <a
+                        href={whatsappHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-blue/10 px-4 py-2.5 font-heading text-xs font-bold uppercase tracking-wider text-brand-blue transition-colors hover:bg-brand-red hover:text-white"
+                      >
+                        <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                        <span>Enquire on WhatsApp</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
               );
             })}
           </div>

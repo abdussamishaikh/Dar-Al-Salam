@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": "cctv",
+      "title": "CCTV",
+      "category": "Security & Access",
+      "image": "/images/products/cctv.jpg",
+      "description": "Indoor and outdoor HD surveillance cameras for offices, shops, and warehouses."
+    },
+    {
+      "id": "nvr",
+      "title": "NVR",
+      "category": "Security & Access",
+      "image": "/images/products/nvr.jpg",
+      "description": "Network Video Recorders for reliable multi-channel security recording and remote viewing."
+    },
+    {
+      "id": "computer",
+      "title": "Computer",
+      "category": "Computing",
+      "image": "/images/products/computer.jpg",
+      "description": "Business desktop computers and complete workstation setups."
+    },
+    {
+      "id": "laptop",
+      "title": "Laptop",
+      "category": "Computing",
+      "image": "/images/products/laptop.jpg",
+      "description": "Personal and enterprise laptops from Dell, HP, Lenovo, Toshiba, and Huawei."
+    },
+    {
+      "id": "tablet",
+      "title": "Tablet",
+      "category": "Mobile & Tablets",
+      "image": "/images/products/tablet.jpg",
+      "description": "Android and business tablets for everyday productivity and mobility."
+    },
+    {
+      "id": "mobiles",
+      "title": "Mobiles",
+      "category": "Mobile & Tablets",
+      "image": "/images/products/mobiles.jpg",
+      "description": "Latest smartphones and mobile devices with genuine accessories."
+    },
+    {
+      "id": "macbook",
+      "title": "MacBook",
+      "category": "Computing",
+      "image": "/images/products/macbook.jpg",
+      "description": "Apple MacBook Air and MacBook Pro models for creative and business workflows."
+    },
+    {
+      "id": "ipad",
+      "title": "iPad",
+      "category": "Mobile & Tablets",
+      "image": "/images/products/ipad.jpg",
+      "description": "Apple iPad lineup for work, study, and point-of-sale applications."
+    },
+    {
+      "id": "video-intercom",
+      "title": "Video Intercom",
+      "category": "Security & Access",
+      "image": "/images/products/video-intercom.jpg",
+      "description": "Smart video door phone and intercom systems from Hikvision and Panasonic."
+    },
+    {
+      "id": "attendance",
+      "title": "Attendance",
+      "category": "Security & Access",
+      "image": "/images/products/attendance.jpg",
+      "description": "Biometric time attendance machines and access control from ZKTeco and eSSL."
+    },
+    {
+      "id": "wifi-access-point",
+      "title": "WiFi Access Point",
+      "category": "Networking",
+      "image": "/images/products/wifi-access-point.jpg",
+      "description": "High-speed commercial wireless access points for seamless office coverage."
+    },
+    {
+      "id": "cables",
+      "title": "Cables",
+      "category": "Networking",
+      "image": "/images/products/cables.jpg",
+      "description": "Structured Cat6/Cat6A network cables, patch cords, HDMI, and power accessories."
+    }
+  ]
+}

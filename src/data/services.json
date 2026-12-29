@@ -1,17 +1,17 @@
 {
   "homePreviews": [
     {
-      "id": "laptop-computer-sales",
-      "title": "Laptop & Computer Sales",
-      "description": "Business and personal laptops and desktops from trusted global brands including Dell, HP, Lenovo, Toshiba, Huawei, and Apple.",
-      "icon": "laptop",
-      "category": "Devices & Hardware"
-    },
-    {
       "id": "mobile-phone-sales-services",
       "title": "Mobile Phone Sales & Services",
       "description": "Smartphones, mobile phone repairs, and tablet repair services delivered with reliable diagnostics and quality parts.",
       "icon": "smartphone",
+      "category": "Devices & Hardware"
+    },
+    {
+      "id": "laptop-computer-sales",
+      "title": "Laptop & Computer Sales",
+      "description": "Business and personal laptops and desktops from trusted global brands including Dell, HP, Lenovo, Toshiba, Huawei, and Apple.",
+      "icon": "laptop",
       "category": "Devices & Hardware"
     },
     {
@@ -51,7 +51,14 @@
       "icon": "laptop",
       "category": "Devices & Hardware",
       "brandsLabel": "Brands",
-      "brands": ["Dell", "HP", "Lenovo", "Toshiba", "Huawei", "Apple"],
+      "brands": [
+        "Dell",
+        "HP",
+        "Lenovo",
+        "Toshiba",
+        "Huawei",
+        "Apple"
+      ],
       "items": []
     },
     {
@@ -90,7 +97,11 @@
       "icon": "cctv",
       "category": "Security & Access",
       "brandsLabel": "Brands",
-      "brands": ["Hikvision", "CP Plus", "UNV (Uniview)"],
+      "brands": [
+        "Hikvision",
+        "CP Plus",
+        "UNV (Uniview)"
+      ],
       "items": []
     },
     {
@@ -100,7 +111,11 @@
       "icon": "hard-drive",
       "category": "Security & Access",
       "brandsLabel": "Brands",
-      "brands": ["Hikvision", "CP Plus", "UNV (Uniview)"],
+      "brands": [
+        "Hikvision",
+        "CP Plus",
+        "UNV (Uniview)"
+      ],
       "items": []
     },
     {
@@ -110,7 +125,10 @@
       "icon": "fingerprint",
       "category": "Security & Access",
       "brandsLabel": "Brands",
-      "brands": ["ZKTeco", "eSSL"],
+      "brands": [
+        "ZKTeco",
+        "eSSL"
+      ],
       "items": [
         "Attendance machines",
         "Door lock systems"
@@ -123,7 +141,10 @@
       "icon": "video",
       "category": "Security & Access",
       "brandsLabel": "Brands",
-      "brands": ["Hikvision", "Panasonic"],
+      "brands": [
+        "Hikvision",
+        "Panasonic"
+      ],
       "items": []
     },
     {
@@ -133,7 +154,12 @@
       "icon": "phone-call",
       "category": "Networking & Connectivity",
       "brandsLabel": "Brands",
-      "brands": ["Grandstream", "Yeastar", "Panasonic", "NEC"],
+      "brands": [
+        "Grandstream",
+        "Yeastar",
+        "Panasonic",
+        "NEC"
+      ],
       "items": []
     },
     {
@@ -157,7 +183,12 @@
       "icon": "globe",
       "category": "Business IT & Cloud",
       "brandsLabel": "Platforms",
-      "brands": ["GoDaddy", "Microsoft 365", "Hostinger", "Bluehost"],
+      "brands": [
+        "GoDaddy",
+        "Microsoft 365",
+        "Hostinger",
+        "Bluehost"
+      ],
       "items": []
     },
     {
@@ -167,7 +198,11 @@
       "icon": "shield-check",
       "category": "Business IT & Cloud",
       "brandsLabel": "Brands",
-      "brands": ["Kaspersky", "ESET NOD32", "ESET"],
+      "brands": [
+        "Kaspersky",
+        "ESET NOD32",
+        "ESET"
+      ],
       "items": []
     },
     {
@@ -205,7 +240,11 @@
       "icon": "server",
       "category": "Business IT & Cloud",
       "brandsLabel": "Solutions for",
-      "brands": ["Offices", "Shops", "Warehouses"],
+      "brands": [
+        "Offices",
+        "Shops",
+        "Warehouses"
+      ],
       "items": [
         "IT service and support",
         "Computer setup",

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import siteConfig from '../data/siteconfig.json';
 import Logo from './Logo';
 
@@ -106,6 +106,15 @@ export default function Footer() {
                 {siteConfig.address.formattedLines.join(' ')}
               </address>
             </div>
+            {siteConfig.businessHours && (
+              <div className="mt-4 flex items-start gap-2.5 text-sm text-slate-300/90">
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand-cyan" aria-hidden="true" />
+                <div>
+                  <p className="font-semibold text-white">{siteConfig.businessHours.hours}</p>
+                  <p className="text-xs text-slate-300/80">{siteConfig.businessHours.days}</p>
+                </div>
+              </div>
+            )}
             <a
               href={siteConfig.googleMaps.directionsUrl}
               target="_blank"

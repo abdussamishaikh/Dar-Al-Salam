@@ -23,10 +23,26 @@
     }
   },
   "whatsapp": {
-    "number": "971555991769",
-    "display": "0555991769",
     "url": "https://wa.me/971555991769",
-    "defaultMessage": "Hello Dar Al Salam, I would like to enquire about your products and IT services."
+    "defaultMessage": "Hello Dar Al Salam, I would like to enquire about your products and IT services.",
+    "sales": {
+      "label": "Sales",
+      "number": "971555991769",
+      "display": "0555991769",
+      "url": "https://wa.me/971555991769",
+      "defaultMessage": "Hello Dar Al Salam Sales, I would like to enquire about your products and prices."
+    },
+    "support": {
+      "label": "Support",
+      "number": "971561204459",
+      "display": "+971561204459",
+      "url": "https://wa.me/971561204459",
+      "defaultMessage": "Hello Dar Al Salam Support, I need assistance with a repair or IT service."
+    }
+  },
+  "businessHours": {
+    "hours": "9:00 AM - 11:30 PM",
+    "days": "Monday - Sunday"
   },
   "address": {
     "company": "DAR AL SALAM MOBILE & COMPUTER TRADING",
@@ -51,6 +67,7 @@
   "navigation": [
     { "label": "Home", "path": "/" },
     { "label": "About", "path": "/about" },
+    { "label": "Products", "path": "/products" },
     { "label": "Services", "path": "/services" },
     { "label": "Contact", "path": "/contact" }
   ],
@@ -77,6 +94,12 @@
         "description": "Explore laptop & computer sales, mobile & MacBook repair, Hikvision CCTV, NVR systems, ZKTeco attendance, Grandstream PBX, structured cabling, Wi-Fi, Microsoft 365 & Kaspersky in Sharjah.",
         "keywords": "Dell HP Lenovo Apple Sharjah, MacBook repair Sharjah, Hikvision CCTV Sharjah, ZKTeco attendance UAE, structured cabling Sharjah, Kaspersky ESET",
         "path": "/services"
+      },
+      "products": {
+        "title": "Products: CCTV, NVR, Laptops, Mobiles, MacBook & Networking | Dar Al Salam",
+        "description": "Browse CCTV cameras, NVR systems, computers, laptops, tablets, mobiles, MacBook, iPad, video intercom, attendance machines, WiFi access points, and cables in Sharjah, UAE.",
+        "keywords": "CCTV Sharjah, NVR Sharjah, Laptop Computer Sharjah, Mobile MacBook iPad Sharjah, Video Intercom, Attendance Machine, WiFi Access Point, Network Cables",
+        "path": "/products"
       },
       "contact": {
         "title": "Contact Us | Dar Al Salam Mobile & Computer Trading Sharjah",
