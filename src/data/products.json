@@ -83,6 +83,20 @@
       "category": "Networking",
       "image": "/images/products/cables.jpg",
       "description": "Structured Cat6/Cat6A network cables, patch cords, HDMI, and power accessories."
+    },
+    {
+      "id": "telephone",
+      "title": "Telephone",
+      "category": "Networking",
+      "image": "/images/products/telephone.jpg",
+      "description": "Business IP desk phones and office telephones from Grandstream, Panasonic, and NEC."
+    },
+    {
+      "id": "telephone-pbx-system",
+      "title": "Telephone PBX System",
+      "category": "Networking",
+      "image": "/images/products/telephone-pbx-system.jpg",
+      "description": "Enterprise IP PBX communication systems from Grandstream, Yeastar, Panasonic, and NEC."
     }
   ]
 }
