@@ -55,6 +55,7 @@ export default function Services() {
             })}
           </div>
 
+          <h2 className="sr-only">Available Technology Services</h2>
           <ServiceGrid services={filteredServices} />
         </div>
       </section>

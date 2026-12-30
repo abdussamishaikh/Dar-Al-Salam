@@ -276,7 +276,7 @@ export default function Home() {
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-light">
                     <img
                       src={product.image}
-                      alt={product.title}
+                      alt={`${product.title} - ${product.category} product at Dar Al Salam Sharjah`}
                       className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
                       loading="lazy"
                     />
